@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /Users/ibe/Documents/project-landing 2>&1; echo \"---\"; ls -la /Users/ibe/Documents/ 2>&1 | head -30)",
+      "WebFetch(domain:homa.helloibe.com)",
+      "Bash(curl -s -L https://homa.helloibe.com)",
+      "Bash(curl -s https://homa.helloibe.com/robots.txt)",
+      "Bash(curl -s https://homa.helloibe.com/sitemap.xml)",
+      "Bash(curl -s https://homa.helloibe.com/manifest.json)",
+      "Bash(curl -s https://homa.helloibe.com/manifest.webmanifest)",
+      "Bash(npm -v)",
+      "Bash(git -C /Users/ibe/Documents/project-landing status)",
+      "Bash(npx sv *)",
+      "Bash(npx svelte-kit *)",
+      "Bash(npx svelte-check *)",
+      "Bash(npm run *)",
+      "Bash(curl -sf http://localhost:5173)",
+      "Bash(break)",
+      "Read(//private/tmp/**)",
+      "Bash(npx chromium-cli *)",
+      "Bash(npx --yes playwright --version)",
+      "Bash(node -e ' *)",
+      "Bash(ls -la ~/Library/Caches/ms-playwright 2>/dev/null || echo \"no cache\")",
+      "Read(//Users/ibe/Library/Caches/**)",
+      "Bash(curl -s http://localhost:5173/profile)",
+      "Bash(curl -s http://localhost:5173/products/homa)",
+      "Bash(lsof -ti:5173 -sTCP:LISTEN)",
+      "Bash(xargs -r kill)"
+    ]
+  }
+}
