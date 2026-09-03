@@ -31,6 +31,24 @@
         </p>
         <a class="card-link" href="/products/homa">Lihat detail &rarr;</a>
       </div>
+      <div class="card">
+        <span class="badge">Aktif Dikembangkan</span>
+        <h3>Undangan Digital</h3>
+        <p>
+          Template undangan pernikahan digital yang bisa dipilih dan dijadikan undangan hari
+          bahagiamu sendiri.
+        </p>
+        <a class="card-link" href="/products/undangan-digital">Lihat detail &rarr;</a>
+      </div>
+      <div class="card">
+        <span class="badge">Aktif Dikembangkan</span>
+        <h3>Sedia</h3>
+        <p>
+          Atur inventori, produk, dan harga warung kecil — catat transaksi dan lihat statistik
+          untung rugi penjualan dengan jelas.
+        </p>
+        <a class="card-link" href="/products/sedia">Lihat detail &rarr;</a>
+      </div>
     </div>
   </div>
 </section>
