@@ -172,6 +172,27 @@ main {
   min-height: calc(100vh - 68px - 100px);
 }
 
+main.immersive {
+  min-height: 100dvh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+html.valley-lock,
+html.valley-lock body {
+  overflow: hidden;
+  height: 100%;
+  overscroll-behavior: none;
+  background: #eef5f0;
+}
+
+@media (prefers-color-scheme: dark) {
+  html.valley-lock,
+  html.valley-lock body {
+    background: #0f1f18;
+  }
+}
+
 .hero {
   padding: 5rem 0 3.5rem;
   border-top: none;

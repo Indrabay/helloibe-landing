@@ -17,12 +17,17 @@
   function isActive(href: string) {
     return href === "/" ? page.url.pathname === "/" : page.url.pathname.startsWith(href);
   }
+
+  const immersive = $derived(
+    page.url.pathname === "/profile" || page.url.pathname === "/profile/"
+  );
 </script>
 
 <svelte:head>
   <link rel="icon" href={favicon} />
 </svelte:head>
 
+{#if !immersive}
 <header class="site-header">
   <div class="container">
     <a class="brand" href="/">
@@ -46,11 +51,13 @@
     </ul>
   </div>
 </header>
+{/if}
 
-<main>
+<main class:immersive>
   {@render children()}
 </main>
 
+{#if !immersive}
 <footer class="site-footer">
   <div class="container">
     <p>&copy; 2026 helloibe. All rights reserved.</p>
@@ -61,3 +68,4 @@
     </ul>
   </div>
 </footer>
+{/if}
