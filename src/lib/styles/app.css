@@ -183,14 +183,7 @@ html.valley-lock body {
   overflow: hidden;
   height: 100%;
   overscroll-behavior: none;
-  background: #eef5f0;
-}
-
-@media (prefers-color-scheme: dark) {
-  html.valley-lock,
-  html.valley-lock body {
-    background: #0f1f18;
-  }
+  background: #88b970;
 }
 
 .hero {

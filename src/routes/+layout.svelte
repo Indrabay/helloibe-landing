@@ -19,7 +19,12 @@
   }
 
   const immersive = $derived(
-    page.url.pathname === "/profile" || page.url.pathname === "/profile/"
+    page.url.pathname === "/profile" ||
+      page.url.pathname === "/profile/" ||
+      page.url.pathname === "/cobacoba" ||
+      page.url.pathname === "/cobacoba/" ||
+      page.url.pathname === "/tiru" ||
+      page.url.pathname === "/tiru/"
   );
 </script>
 
